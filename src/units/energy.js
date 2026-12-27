@@ -1,0 +1,73 @@
+/** Energy. Base unit: joule. */
+export default {
+  id: 'energy',
+  name: 'Energy',
+  nameKo: '에너지',
+  description: '에너지',
+  base: 'J',
+  units: {
+    J: {
+      name: 'Joule',
+      nameKo: '줄',
+      symbol: 'J',
+      toBase: 1,
+      aliases: ['joule', 'joules'],
+    },
+    kJ: {
+      name: 'Kilojoule',
+      nameKo: '킬로줄',
+      symbol: 'kJ',
+      toBase: 1000,
+      aliases: ['kilojoule', 'kilojoules'],
+    },
+    MJ: {
+      name: 'Megajoule',
+      nameKo: '메가줄',
+      symbol: 'MJ',
+      toBase: 1e6,
+      aliases: ['megajoule', 'megajoules'],
+    },
+    cal: {
+      name: 'Calorie',
+      nameKo: '칼로리',
+      symbol: 'cal',
+      toBase: 4.184,
+      aliases: ['calorie', 'calories'],
+    },
+    kcal: {
+      name: 'Kilocalorie',
+      nameKo: '킬로칼로리',
+      symbol: 'kcal',
+      toBase: 4184,
+      aliases: ['kilocalorie', 'kilocalories', 'Cal'],
+    },
+    Wh: {
+      name: 'Watt-hour',
+      nameKo: '와트시',
+      symbol: 'Wh',
+      toBase: 3600,
+      aliases: ['watthour', 'watt-hour'],
+    },
+    kWh: {
+      name: 'Kilowatt-hour',
+      nameKo: '킬로와트시',
+      symbol: 'kWh',
+      toBase: 3.6e6,
+      aliases: ['kilowatthour', 'kilowatt-hour'],
+    },
+    BTU: {
+      name: 'British thermal unit',
+      nameKo: '영국 열량 단위',
+      symbol: 'BTU',
+      toBase: 1055.05585262,
+      aliases: ['btu'],
+    },
+    eV: {
+      name: 'Electronvolt',
+      nameKo: '전자볼트',
+      symbol: 'eV',
+      toBase: 1.602176634e-19,
+      aliases: ['electronvolt', 'electronvolts'],
+    },
+  },
+};

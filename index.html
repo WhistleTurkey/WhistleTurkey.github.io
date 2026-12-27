@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>척도 — 단위 환산</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="rail">
+        <div class="brand">
+          <span class="brand-mark">척</span>
+          <div>
+            <p class="brand-kicker">conversion-lib</p>
+            <h1>척도</h1>
+          </div>
+        </div>
+        <p class="rail-copy">길이, 무게, 부피부터 온도와 데이터 용량까지 한곳에서 환산합니다.</p>
+        <nav class="category-nav" id="categoryNav" aria-label="단위 분류"></nav>
+      </aside>
+
+      <main class="stage">
+        <header class="stage-head">
+          <div>
+            <p class="eyebrow" id="categoryEyebrow">길이 · 너비 · 높이</p>
+            <h2 id="categoryTitle">길이 환산</h2>
+          </div>
+          <label class="precision">
+            소수점
+            <input id="precisionInput" type="range" min="0" max="8" value="4" />
+            <span id="precisionValue">4</span>
+          </label>
+        </header>
+
+        <section class="converter" aria-label="단위 환산기">
+          <div class="panel">
+            <label for="fromValue">값</label>
+            <input id="fromValue" type="number" inputmode="decimal" value="1" step="any" />
+            <label for="fromUnit">원래 단위</label>
+            <select id="fromUnit"></select>
+          </div>
+
+          <button class="swap" id="swapButton" type="button" aria-label="단위 바꾸기">⇄</button>
+
+          <div class="panel panel-result">
+            <p class="result-label">환산 결과</p>
+            <p class="result-value" id="resultValue">—</p>
+            <label for="toUnit">바꿀 단위</label>
+            <select id="toUnit"></select>
+            <button class="copy" id="copyButton" type="button">결과 복사</button>
+          </div>
+        </section>
+
+        <p class="status" id="statusLine" role="status"></p>
+
+        <section class="table-card">
+          <div class="table-head">
+            <h3>같은 분류의 모든 단위</h3>
+            <input id="unitSearch" type="search" placeholder="단위 검색" />
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>단위</th>
+                  <th>기호</th>
+                  <th>값</th>
+                </tr>
+              </thead>
+              <tbody id="resultTable"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

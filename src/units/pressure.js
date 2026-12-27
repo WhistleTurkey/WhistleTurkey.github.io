@@ -1,0 +1,73 @@
+/** Pressure. Base unit: pascal. */
+export default {
+  id: 'pressure',
+  name: 'Pressure',
+  nameKo: '압력',
+  description: '압력',
+  base: 'Pa',
+  units: {
+    Pa: {
+      name: 'Pascal',
+      nameKo: '파스칼',
+      symbol: 'Pa',
+      toBase: 1,
+      aliases: ['pascal', 'pascals'],
+    },
+    kPa: {
+      name: 'Kilopascal',
+      nameKo: '킬로파스칼',
+      symbol: 'kPa',
+      toBase: 1000,
+      aliases: ['kilopascal', 'kilopascals'],
+    },
+    MPa: {
+      name: 'Megapascal',
+      nameKo: '메가파스칼',
+      symbol: 'MPa',
+      toBase: 1e6,
+      aliases: ['megapascal', 'megapascals'],
+    },
+    bar: {
+      name: 'Bar',
+      nameKo: '바',
+      symbol: 'bar',
+      toBase: 100000,
+      aliases: ['bars'],
+    },
+    mbar: {
+      name: 'Millibar',
+      nameKo: '밀리바',
+      symbol: 'mbar',
+      toBase: 100,
+      aliases: ['millibar', 'millibars'],
+    },
+    atm: {
+      name: 'Atmosphere',
+      nameKo: '기압',
+      symbol: 'atm',
+      toBase: 101325,
+      aliases: ['atmosphere', 'atmospheres'],
+    },
+    psi: {
+      name: 'Pound per square inch',
+      nameKo: '제곱인치당 파운드',
+      symbol: 'psi',
+      toBase: 6894.757293168,
+      aliases: ['poundpersquareinch'],
+    },
+    mmHg: {
+      name: 'Millimeter of mercury',
+      nameKo: '수은주 밀리미터',
+      symbol: 'mmHg',
+      toBase: 133.322387415,
+      aliases: ['mmhg', 'torr'],
+    },
+    inHg: {
+      name: 'Inch of mercury',
+      nameKo: '수은주 인치',
+      symbol: 'inHg',
+      toBase: 3386.389,
+      aliases: ['inhg'],
+    },
+  },
+};

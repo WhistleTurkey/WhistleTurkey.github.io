@@ -1,0 +1,73 @@
+/** Time. Base unit: second. Month and year use average Gregorian lengths. */
+export default {
+  id: 'time',
+  name: 'Time',
+  nameKo: '시간',
+  description: '시간',
+  base: 's',
+  units: {
+    ns: {
+      name: 'Nanosecond',
+      nameKo: '나노초',
+      symbol: 'ns',
+      toBase: 1e-9,
+      aliases: ['nanosecond', 'nanoseconds'],
+    },
+    ms: {
+      name: 'Millisecond',
+      nameKo: '밀리초',
+      symbol: 'ms',
+      toBase: 0.001,
+      aliases: ['millisecond', 'milliseconds'],
+    },
+    s: {
+      name: 'Second',
+      nameKo: '초',
+      symbol: 's',
+      toBase: 1,
+      aliases: ['sec', 'second', 'seconds'],
+    },
+    min: {
+      name: 'Minute',
+      nameKo: '분',
+      symbol: 'min',
+      toBase: 60,
+      aliases: ['minute', 'minutes'],
+    },
+    h: {
+      name: 'Hour',
+      nameKo: '시간',
+      symbol: 'h',
+      toBase: 3600,
+      aliases: ['hr', 'hour', 'hours'],
+    },
+    d: {
+      name: 'Day',
+      nameKo: '일',
+      symbol: 'd',
+      toBase: 86400,
+      aliases: ['day', 'days'],
+    },
+    wk: {
+      name: 'Week',
+      nameKo: '주',
+      symbol: 'wk',
+      toBase: 604800,
+      aliases: ['week', 'weeks'],
+    },
+    mo: {
+      name: 'Month',
+      nameKo: '월',
+      symbol: 'mo',
+      toBase: 2629746,
+      aliases: ['month', 'months'],
+    },
+    yr: {
+      name: 'Year',
+      nameKo: '년',
+      symbol: 'yr',
+      toBase: 31556952,
+      aliases: ['year', 'years'],
+    },
+  },
+};
